@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Depunch</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #2a1d14 radial-gradient(circle at 40% 30%, #6b4a30 0%, #2a1d14 70%);
+         font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #f6ecd8; }
+  main { max-width: 34rem; padding: 2rem 1.4rem; text-align: center; }
+  h1 { font-size: 2.6rem; margin: 0 0 .3rem; letter-spacing: .04em; }
+  p { line-height: 1.5; opacity: .9; }
+  .choix { display: grid; gap: 1rem; margin: 1.8rem 0 1.2rem; }
+  a.btn { display: block; padding: 1.1rem 1rem; border-radius: 14px; text-decoration: none; color: #2a1d14;
+          background: #f3dfb8; box-shadow: 0 6px 0 #a07c4c, 0 10px 24px rgba(0,0,0,.35); font-weight: 700; font-size: 1.25rem; }
+  a.btn small { display: block; font-weight: 400; font-size: .9rem; margin-top: .25rem; opacity: .8; }
+  a.btn:active { transform: translateY(3px); box-shadow: 0 3px 0 #a07c4c; }
+  .note { font-size: .85rem; opacity: .7; }
+</style>
+</head>
+<body>
+<main>
+  <h1>DEPUNCH</h1>
+  <p>Dépunche des planches de pions, tords des grappes de soldats, vide des sachets de dés et de meeples,
+     ouvre des boosters… puis range tout dans la boîte.</p>
+  <div class="choix">
+    <a class="btn" href="3d/index.html">Version 3D<small>Table en bois, vraie physique (plus lourde à charger)</small></a>
+    <a class="btn" href="2d/index.html">Version 2D<small>Légère, idéale sur téléphone</small></a>
+  </div>
+  <p class="note">Au doigt : appui long sur un pion pour le dépuncher, glisser pour le déplacer.
+     En paysage, c'est plus confortable. Le premier chargement peut prendre quelques secondes.</p>
+</main>
+</body>
+</html>
